@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/banner-back-end.jpg" width="85%"/>
+<img src="./assets/banner-back-end.jpeg" width="85%"/>
 </div>
 <p align="center">
   <img src="https://raw.githubusercontent.com/daviribrito/daviribrito/output/github-contribution-grid-snake-dark.svg" />
